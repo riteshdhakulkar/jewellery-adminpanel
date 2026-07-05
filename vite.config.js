@@ -16,7 +16,9 @@ function figmaAssetResolver() {
 }
 
 export default defineConfig({
-  base: "/jewellery-adminpanel/",   // 👈 Add this line
+  // No `base` override — defaults to "/", which is correct for Vercel
+  // (serves from the domain root). Only set `base: "/repo-name/"` if you
+  // deploy this same build to GitHub Pages as a project site instead.
 
   plugins: [
     figmaAssetResolver(),
